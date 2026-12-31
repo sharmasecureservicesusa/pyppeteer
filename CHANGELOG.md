@@ -1,9 +1,28 @@
 History
 =======
 
-## Version ?.?.? (next version, pup2.1.1 overhaul)
+## Version 2.0.0
 
-* [populate me]
+* Bump pyee version, which removes support for Python 3.7
+* Bumped included browser version to revision 1181205. It may not match the base p*u*ppeteer version, but at least it runs
+* Fix invalid escape sequence (#453)
+* Fix deprecated asyncio wait in page.py (#451)
+* Remove version_info. `version` is still present and can be parsed if necessary
+
+## Version 1.0.2
+
+* Fix circular import as result of 1.0.1 (#344)
+
+## Version 1.0.1
+
+* don't configure logging ourselves (#343)
+* make logging better for chromium downloader
+
+## Version 1.0.0
+
+* hotfix: websockets 10 for python 3.10 (#321, #327)
+  * removes support for python 3.6./
+* remove `Page.craete`
 
 ## Version 0.2.6
 
